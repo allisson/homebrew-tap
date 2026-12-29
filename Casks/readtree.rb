@@ -1,10 +1,10 @@
 cask "readtree" do
-  version "0.10.1"
-  sha256 "7009951e543274f5d2bd7312fba69929935928817e4460488c2721c3045bf13d"
+  version "0.11.0"
+  sha256 "be06a87dcbb4ebfd759f6d330875bff8ba45fcbbd42fe42d6f3eeda985042c5a"
 
   url "https://github.com/allisson/readtree/releases/download/v#{version}/readtree-#{version}-macos.zip"
   name "Readtree"
-  desc "Read-only browser for code, documentation and Git changes"
+  desc "Browser for code, documentation and Git changes"
   homepage "https://github.com/allisson/readtree"
 
   depends_on macos: :sequoia

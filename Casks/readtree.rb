@@ -1,6 +1,6 @@
 cask "readtree" do
-  version "0.11.0"
-  sha256 "be06a87dcbb4ebfd759f6d330875bff8ba45fcbbd42fe42d6f3eeda985042c5a"
+  version "0.12.0"
+  sha256 "e9a67ac5bda2075097b6451b9fe91c15622b1e537d3fd8cbbfab7ddda1f9178f"
 
   url "https://github.com/allisson/readtree/releases/download/v#{version}/readtree-#{version}-macos.zip"
   name "Readtree"
